@@ -12,3 +12,5 @@
 
 
 ***
+# # 使用git 在本地创建一个项目的过程
+git clone git@github.com:tanjibo/nodejs.git
